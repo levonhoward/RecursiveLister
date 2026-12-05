@@ -57,9 +57,9 @@ public class RecursiveListerFrame extends JFrame
         displayPnl.add(outputLbl, BorderLayout.NORTH);
 
         // Text Area & Scroll Pane
-        displayTA = new JTextArea(20, 10);
+        displayTA = new JTextArea();
         displayTA.setEditable(false);
-        displayTA.setFont(new Font("Times New Roman", Font.PLAIN, 16));
+        displayTA.setFont(new Font("Times New Roman", Font.PLAIN, 24));
         displaySP = new JScrollPane(displayTA);
         displayPnl.add(displaySP);
     }
